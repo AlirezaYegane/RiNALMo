@@ -1,0 +1,28 @@
+2026-03-03T14:53:19+11:00
+=== AFTER CLEANUP ===
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs            51G  3.2M   51G   1% /run
+efivarfs        432K  241K  187K  57% /sys/firmware/efi/efivars
+/dev/nvme0n1p3  926G  713G  166G  82% /
+tmpfs           252G  4.0K  252G   1% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+/dev/nvme0n1p1  846M   86M  761M  11% /boot/efi
+/dev/sda        1.8T  1.7T     0 100% /mnt/shared
+tmpfs            51G  100K   51G   1% /run/user/127
+tmpfs            51G   84K   51G   1% /run/user/1033
+tmpfs            51G   88K   51G   1% /run/user/1013
+tmpfs            51G   88K   51G   1% /run/user/1023
+tmpfs            51G   84K   51G   1% /run/user/1000
+tmpfs            51G   84K   51G   1% /run/user/1032
+tmpfs            51G   88K   51G   1% /run/user/1022
+tmpfs            51G   84K   51G   1% /run/user/1036
+
+4.0K	./data
+16K	./scripts
+20K	./ft_schedules
+20K	./pretrain_rnacentral
+92K	./imgs
+108K	./repro
+296K	./rinalmo
+688K	./.git
+1.5M	.
