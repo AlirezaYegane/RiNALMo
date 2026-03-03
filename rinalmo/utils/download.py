@@ -54,6 +54,13 @@ def _write_and_update_progress_bar(file, progress, chunk):
 def _get_download(url: str, local_dir_path: Path) -> Path:
     filename = url.split("/")[-1]
     local_file_path = local_dir_path / filename
+    # SKIP_DOWNLOAD_IF_EXISTS
+    from pathlib import Path as _Path
+    try:
+        if _Path(local_file_path).exists() and _Path(local_file_path).stat().st_size > 0:
+            return local_file_path
+    except Exception:
+        pass
 
     r = requests.get(url, stream=True)
 

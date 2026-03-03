@@ -1,0 +1,21 @@
+================ RiNALMo Pretraining Prep (paper-like) ================
+
+[OK] unique.fa: pretrain_paperlike/work/unique.fa
+[OK] cluster.tsv: pretrain_paperlike/out/linclust_cluster.tsv
+
+-------------------------- Where we are -------------------------------
+After exact dedup (rmdup): 40738773 sequences
+After linclust (reps/clusters): 16663058 clusters
+Assignments in cluster.tsv: 40738773 rows (should match unique seqs)
+
+--------------------- How much got collapsed --------------------------
+Kept as representatives: 40.90%
+Collapsed by clustering: 59.10%
+Average cluster size: 2.445 sequences/cluster
+
+--------------------- Cluster size distribution -----------------------
+clusters=16663058
+members_total=40738773
+min=1 median=1 p90=2 p99=19 max=184483
+
+=======================================================================

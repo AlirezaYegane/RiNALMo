@@ -1,0 +1,38 @@
+
+# big artifacts
+pretrain_paperlike/
+downloads/
+weights/
+outputs/
+splicesite_data/
+splicesite_test/
+mrl_data/
+ss_data/
+
+# scratch artifacts
+*.ct
+*.aria2
+
+# python build / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+
+# backups
+*.bak
+
+# model weights
+*.pt
+*.pth
+*.ckpt
+
+# local tools (اگر داخل ریپو ابزار نصب کردی)
+tools/
+
+# small datasets / subsets (keep out of git)
+pretrain_33k/
+pretrain_subset/
